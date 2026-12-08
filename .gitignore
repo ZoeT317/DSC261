@@ -1,0 +1,5 @@
+*.jsonl
+.cache/
+__pycache__/
+*.pyc
+.env
