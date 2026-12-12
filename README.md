@@ -23,6 +23,19 @@ blind_baseline/
 │   ├── results_matched/        blind results on the word-length-matched datasets
 │   └── results_github/         GitHub feature analysis
 └── figures/
+
+data_validation/
+├── matched_length_diagnostics.csv
+├── matched_sample_manifest.csv
+├── original_length_statistics.csv
+├── validate_and_match.py
+└── validation_checks.csv
+
+mia/
+├── mia_score.py
+├── pythia-160m__by_rate.csv
+├── pythia-160m__fold_summary.csv
+└── pythia-160m__loss_by_domain.csv
 ```
 
 The generated datasets (`*.jsonl`) are not included because of their size. They can be rebuilt with the commands below.
